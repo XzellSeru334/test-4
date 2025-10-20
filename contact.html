@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Xzell Security</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><linearGradient id="g5" x1="0" x2="1"><stop offset="0" stop-color="#6b2e9f"/><stop offset="1" stop-color="#0b6bff"/></linearGradient></defs>
+          <rect width="100" height="100" rx="16" fill="url(#g5)"/>
+          <path d="M30 60 L45 35 L60 60 Z" fill="rgba(255,255,255,0.95)"/>
+        </svg>
+        <div>
+          <h1>Xzell Security</h1>
+          <p>Your Security, Our Commitment.</p>
+        </div>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="training.html">Training</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero-card">
+        <h2>Contact Us</h2>
+        <p class="small">Have questions or want a quote? Fill the form below or email us at <a href="mailto:info@xzellsecurity.com">info@xzellsecurity.com</a>.</p>
+        <form id="contactForm" onsubmit="handleContact(event)">
+          <div class="field">
+            <label class="small">Full Name</label>
+            <input type="text" name="name" required placeholder="Jane Doe">
+          </div>
+          <div class="field">
+            <label class="small">Email</label>
+            <input type="email" name="email" required placeholder="you@example.com">
+          </div>
+          <div class="field">
+            <label class="small">I am interested in</label>
+            <select name="service">
+              <option>Physical Security</option>
+              <option>VIP Protection</option>
+              <option>IT Security</option>
+              <option>Training</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="small">Message</label>
+            <textarea name="message" placeholder="How can we help?"></textarea>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center">
+            <button class="btn" type="submit">Send Message</button>
+            <span class="small">Call: +232-XXX-XXXX</span>
+          </div>
+          <p id="contactStatus" class="small" style="margin-top:8px;color:var(--muted)"></p>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Xzell Security</strong> • Your Security, Our Commitment.<br>
+          <span class="small">Registered in Sierra Leone. Contact: <a href="mailto:info@xzellsecurity.com">info@xzellsecurity.com</a></span>
+        </div>
+        <div class="kv">
+          <span class="small">Follow</span>
+          <div class="badge">LinkedIn</div>
+          <div class="badge">Twitter</div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Xzell Security — Your Security, Our Commitment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <!-- Inline logo -->
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" aria-hidden="true">
+          <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#6b2e9f"/><stop offset="1" stop-color="#0b6bff"/></linearGradient></defs>
+          <rect width="100" height="100" rx="16" fill="url(#g)"/>
+          <path d="M30 60 L45 35 L60 60 Z" fill="rgba(255,255,255,0.95)"/>
+        </svg>
+        <div>
+          <h1>Xzell Security</h1>
+          <p>Your Security, Our Commitment.</p>
+        </div>
+      </div>
+      <nav class="nav" role="navigation" aria-label="Main Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="training.html">Training</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Protect. Secure. Defend.</h2>
+          <p class="lead">Xzell Security delivers modern physical and cybersecurity services tailored to businesses, institutions, and homes. We combine international expertise with local knowledge to create safer communities.</p>
+          <div class="cta">
+            <a class="btn" href="services.html">View Services</a>
+            <a class="btn secondary" href="contact.html">Get a Quote</a>
+          </div>
+
+          <div class="quick-stats">
+            <div class="stat">
+              <h3>4</h3>
+              <p class="small">Core Units</p>
+            </div>
+            <div class="stat">
+              <h3>100+</h3>
+              <p class="small">Trained Personnel</p>
+            </div>
+            <div class="stat">
+              <h3>2034</h3>
+              <p class="small">10,000 Jobs Goal</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-labelledby="contact-title">
+          <h3 id="contact-title">Request a Consultation</h3>
+          <form id="leadForm" action="#" onsubmit="handleLead(event)">
+            <div class="field">
+              <label class="small">Full Name</label>
+              <input type="text" name="name" required placeholder="Jane Doe">
+            </div>
+            <div class="field">
+              <label class="small">Email</label>
+              <input type="email" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="field">
+              <label class="small">Service Interested</label>
+              <select name="service">
+                <option>Physical Security</option>
+                <option>VIP Protection</option>
+                <option>IT Security</option>
+                <option>Emergency Response</option>
+              </select>
+            </div>
+            <div class="field">
+              <label class="small">Message</label>
+              <textarea name="message" placeholder="Tell us briefly about your needs"></textarea>
+            </div>
+            <div style="display:flex;gap:8px;align-items:center">
+              <button class="btn" type="submit">Send</button>
+              <span class="small">Or email: <a href="mailto:info@xzellsecurity.com">info@xzellsecurity.com</a></span>
+            </div>
+            <p id="leadStatus" class="small" style="margin-top:8px;color:var(--muted)"></p>
+          </form>
+        </aside>
+      </section>
+
+      <section style="margin-top:26px;">
+        <h3>Our Services</h3>
+        <div class="services-grid" role="list">
+          <div class="card" role="listitem">
+            <h4>Physical Security</h4>
+            <p class="small">Surveillance, access control, mobile patrols and perimeter protection.</p>
+          </div>
+          <div class="card" role="listitem">
+            <h4>VIP Protection</h4>
+            <p class="small">Close protection, secure transportation and threat mitigation.</p>
+          </div>
+          <div class="card" role="listitem">
+            <h4>IT & Cybersecurity</h4>
+            <p class="small">Network assessments, penetration testing, policy development.</p>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-top:20px;">
+        <h3>Why Xzell</h3>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <div class="card" style="flex:1;min-width:220px">
+            <h4>Innovation</h4>
+            <p class="small">Integrating technology and modern security management.</p>
+          </div>
+          <div class="card" style="flex:1;min-width:220px">
+            <h4>Community</h4>
+            <p class="small">Training programs, youth employment and rehabilitation initiatives.</p>
+          </div>
+          <div class="card" style="flex:1;min-width:220px">
+            <h4>Integrity</h4>
+            <p class="small">Transparent, accountable, and client-focused.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div>
+          <strong>Xzell Security</strong> • Your Security, Our Commitment.<br>
+          <span class="small">Registered in Sierra Leone. Contact: <a href="mailto:info@xzellsecurity.com">info@xzellsecurity.com</a></span>
+        </div>
+        <div class="kv">
+          <span class="small">Follow</span>
+          <div class="badge">LinkedIn</div>
+          <div class="badge">Twitter</div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
